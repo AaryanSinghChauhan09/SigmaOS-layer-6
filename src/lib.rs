@@ -47,9 +47,10 @@ pub fn base64_encode(data: &[u8]) -> String {
 }
 
 /// Decode standard base64; rejects invalid chars and bad padding.
+#[allow(clippy::chunks_exact_to_as_chunks)] // as_chunks is unstable
 pub fn base64_decode(s: &str) -> Result<Vec<u8>, PresentationError> {
     let s = s.trim();
-    if s.len() % 4 != 0 {
+    if !s.len().is_multiple_of(4) {
         return Err(PresentationError::BadBase64("length not multiple of 4"));
     }
     let mut out = Vec::with_capacity(s.len() / 4 * 3);
