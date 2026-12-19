@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-6-maintenance
-description: Maintain SigmaOS-layer-6 (sigmaos): OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs
+description: "Maintain SigmaOS-layer-6 (sigmaos): OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs"
 ---
 
 # SigmaOS-layer-6 Maintenance & Parity Skill
