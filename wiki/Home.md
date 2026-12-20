@@ -1,6 +1,6 @@
 # SigmaOS-layer-6
 
-SigmaOS sigmaos-layer-6 component
+OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs.
 
 ## Overview
 
