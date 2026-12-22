@@ -3,7 +3,7 @@ name = "SigmaOS-layer-6"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-6 component"
+description = "OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs"
 
 [lib]
 name = "layer_6"
