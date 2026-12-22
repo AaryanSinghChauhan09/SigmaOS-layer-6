@@ -6,7 +6,7 @@ OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicali
 
 SigmaOS-layer-6 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-6`, `sigmaos-layer-6`
 
 **Depends on:** (none)
 
