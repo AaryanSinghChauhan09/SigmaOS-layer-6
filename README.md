@@ -2,9 +2,9 @@
 
 - **Description:** OSI layer 6 (presentation): base64, percent-encoding, and line-ending canonicalization codecs
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~275 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-6`, `sigmaos-layer-6`
 
 ## Quick start
